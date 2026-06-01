@@ -1,4 +1,6 @@
-# Decentralized Rotating Savings Club (Chit Fund / Tanda)
+# Decentralized Rotating Savings
+
+**Deployed Contract:** [CAO2Y2R4FFY4MGCISSCM3OIICGBLNOSGPANMU3VSWULYZJUDW6MO5QSQ](https://stellar.expert/explorer/testnet/contract/CAO2Y2R4FFY4MGCISSCM3OIICGBLNOSGPANMU3VSWULYZJUDW6MO5QSQ) Club (Chit Fund / Tanda)
 
 A fully decentralized, on-chain rotating savings club built on the Stellar network using Soroban Smart Contracts. Members commit to contributing a fixed amount of XLM every round. Once all members have contributed, a payout function allows releasing the entire pooled amount to one member in rotation, ordered by the sequence they joined. It removes trust dependencies and mathematically ensures each valid round correctly escrows and dispenses pooled assets.
 
@@ -81,7 +83,7 @@ _(Note: 100000000 stroops = 10 XLM)_
 ## Step 4 — Install Frontend Dependencies
 
 ```bash
-cd ../frontend
+frontend
 npm install
 ```
 
